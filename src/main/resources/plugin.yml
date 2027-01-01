@@ -3,15 +3,15 @@ version: ${project.version}
 main: com.franix.radexsmp.Main
 api-version: '1.21'
 author: Franix
-description: Система репортов для сервера
+description: Система репортов с GUI
 
 commands:
   report:
-    description: Отправить жалобу на игрока или управлять репортами
-    usage: /report <игрок> <причина> или /report <accept|close|clear> <id>
+    description: Отправить жалобу или управлять репортами
+    usage: /report <игрок> <причина>
     aliases: [rep, жалоба]
   reports:
-    description: Список всех активных репортов
+    description: Открыть GUI с жалобами
     usage: /reports
     permission: radexsmp.admin
 
@@ -23,5 +23,5 @@ permissions:
     description: Доступ к управлению репортами
     default: op
   radexsmp.notify:
-    description: Получение уведомлений о новых репортах
+    description: Получение уведомлений
     default: op
